@@ -1,0 +1,18 @@
+---
+title: "New lab sweaters"
+date: "2026-11-18"
+image: "../images/posts/261118_Sweaters.jpg"
+description: "Posing in the wet lab"
+---
+
+::: {.hero-banner}
+::: {.banner-text}
+News & events
+:::
+:::
+
+![Thanks for taking the picture John](../images/posts/261118_Sweaters.jpg){style="width: 100%; max-width: 800px; height: auto; display: block; margin: 1rem auto;"}
+
+Top: Yoke, Tata, Basit, Nicole, Lesther, Peter, Ksenia, Maria  
+Bottom: Shreya, Hailey, Sinem, Jingting, Hanna  
+Just Maritella is missing here.

@@ -10,7 +10,7 @@ To help by making a donation, you can contact [Michael Miller](mailto:mhmiller@b
 
 Or, you can make a donation online:
 
-<a href="https://giving.brighamandwomens.org/" class="btn btn-success">BWH Giving</a>
+<a href="https://giving.massgeneralbrigham.org" class="btn btn-success">MGB Giving</a>
 
 Choose “Other”, and input “Van Galen Lab”.
 

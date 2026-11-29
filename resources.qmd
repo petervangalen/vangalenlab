@@ -249,8 +249,8 @@ knitr::kable(data)
 * [Harvard's Bioinformatics and Integrative Genomics PhD Program](https://bmiphd.hms.harvard.edu/big-track/welcome-big) for PhD students
 * [Harvard's Biological and Biomedical Sciences (BBS) Program](https://bbsphd.hms.harvard.edu) for PhD students
 * [Harvard's Biomedical Informatics Program](https://dbmi.hms.harvard.edu/education/masters-program) for MSc students
-* [Harvard Cancer Consortium's Continuing Umbrella of Research Experiences (CURE) Program](https://www.dfhcc.harvard.edu/research/cancer-disparities/students/cure-overview) for student internships
-* [Brigham and Women's Student Success Jobs Program](https://www.brighamandwomens.org/about-bwh/community-health-equity/student-success-jobs-program/student-success-jobs-program) for student internships
+* [Harvard Cancer Consortium Training Programs](https://www.hcc.harvard.edu/training/high-school-college-postbacc) for student internships
+* [Mass General Brigham Youth Program](https://www.massgeneralbrigham.org/en/about/community-health/programs-resources/youth) for student internships
 * [Massachusetts Institute of Technology (MIT) Research Science Institute (RSI)](https://www.cee.org/programs/research-science-institute) for high school students
 
 ---

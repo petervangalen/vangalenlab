@@ -9,7 +9,7 @@ bluesky.png: from https://www.streamlinehq.com/icons/download/bluesky-social-med
 favicon.svg: OneDrive-MassGeneralBrighamIncorporated/lab.ai
 
 #### HOME ####
-240212_ReDeeM.jpeg: "OneDrive-MassGeneralBrighamIncorporated/Funding/Archive/2024-01 MPI R01 with Vijay/Figures/Figure 2.jpeg"
+240212_ReDeeM.jpg: "OneDrive-MassGeneralBrighamIncorporated/Funding/Archive/2024-01 MPI R01 with Vijay/Figures/Figure 2.jpeg"
 190918_Hierarchy.png: "OneDrive-MassGeneralBrighamIncorporated/Presentations/Figures/190918 Normal - CH - Malignant hierarchy.pdf"
 240224_TCR_diversity.png: "OneDrive-MassGeneralBrighamIncorporated/Archive/Website_WP/Images - home/240224 TCR diversity.png"
 
@@ -20,7 +20,7 @@ HMS.svg: https://identityguide.hms.harvard.edu
 
 #### PEOPLE ####
 Naga_Tata.jpg: Slack message 260824
-Ksenia_Safina.jpeg: "OneDrive-MassGeneralBrighamIncorporated/People/220328 Ksenia Safina/250825 Ksenia Safina.JPG" (exported smaller version using Preview)
+Ksenia_Safina.jpg: "OneDrive-MassGeneralBrighamIncorporated/People/220328 Ksenia Safina/250825 Ksenia Safina.JPG" (exported smaller version using Preview)
 Peter_van_Galen.jpg: exported from Photos then match to system sRGB Profile
 missing_person.svg: from https://www.veryicon.com/icons/miscellaneous/bitisland-world/person-18.html, edited in Illustrator
 Others: OneDrive-MassGeneralBrighamIncorporated/Archive/Website_WP/Images - people
@@ -37,7 +37,7 @@ MintChIP.png: "OneDrive-MassGeneralBrighamIncorporated/Archive/Website_WP/Images
 pivot_longer.jpg: "OneDrive-MassGeneralBrighamIncorporated/Archive/Website_WP/Images - resources/pivot_longer.JPG"
 Schematic_square.png: "https://app.biorender.com/illustrations/69a748b5bc99c748dfb6ba6a"
 Single-cell_AML.jpg: "OneDrive-MassGeneralBrighamIncorporated/Archive/Website_WP/Images - resources/Single-cell_AML.jpg"
-vector-pMAL.jpeg: "OneDrive-MassGeneralBrighamIncorporated/Archive/Website_WP/Images - resources/pMAL.jpeg"
+vector-pMAL.jpg: "OneDrive-MassGeneralBrighamIncorporated/Archive/Website_WP/Images - resources/pMAL.jpeg"
 WAT3R-logo.png: https://github.com/mainciburu/WAT3R/blob/main/logo/WAT3Rlogo.png
 
 #### SUPPORTERS ####

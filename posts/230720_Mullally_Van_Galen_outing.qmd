@@ -1,7 +1,7 @@
 ---
 title: "Mullally/Van Galen Labs: Boston Commons + Sunset Cruise"
 date: "2023-07-20"
-image: "../images/posts/230720_Mullally_Van_Galen_outing.jpeg"
+image: "../images/posts/230720_Mullally_Van_Galen_outing.jpg"
 description: "Thanks Ksenia, Nurefsan, and Benny for organizing!"
 ---
 
@@ -11,6 +11,6 @@ News & events
 :::
 :::
 
-![Badminton at Boston Commons](../images/posts/230720_Mullally_Van_Galen_outing.jpeg){style="width: 100%; max-width: 800px; height: auto; display: block; margin: 1rem auto;"}
+![Badminton at Boston Commons](../images/posts/230720_Mullally_Van_Galen_outing.jpg){style="width: 100%; max-width: 800px; height: auto; display: block; margin: 1rem auto;"}
 
 Thanks Ksenia, Nurefsan, and Benny for organizing!

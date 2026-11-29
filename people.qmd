@@ -14,28 +14,28 @@ title-block-banner: "#2c3e50"
 <!-- &nbsp;<i class="fab fa-bluesky"></i> [Bluesky](https://bsky.app/profile/vangalenlab.bsky.social)   -->
 &nbsp;<i class="fab fa-linkedin"></i> [LinkedIn](https://www.linkedin.com/in/peter-van-galen)
 &nbsp;<i class="fa-brands fa-orcid"></i> [ORCID](https://orcid.org/0000-0002-0735-1570)  
-&nbsp;<i class="fas fa-graduation-cap"></i> [Google Scholar](https://scholar.google.com/citations?user=y3NC0VgAAAAJ)
-&nbsp;<i class="fab fa-github"></i> [GitHub](https://github.com/petervangalen)
-&nbsp;<i class="fas fa-dna"></i> [Addgene](https://www.addgene.org/Peter_van_Galen/)
+<i class="fas fa-graduation-cap"></i> [Google Scholar](https://scholar.google.com/citations?user=y3NC0VgAAAAJ)
+&nbsp;<i class="fab fa-github"></i> [GitHub](https://github.com/petervangalen)  
+<i class="fas fa-dna"></i> [Addgene](https://www.addgene.org/Peter_van_Galen/)
 &nbsp;<i class="fas fa-database"></i> [Figshare](https://figshare.com/authors/Peter_van_Galen/20616098)
 :::
 
 ::: {.g-col-12 .g-col-md-4}
-![](images/people/Yoke_Seng_Lee.jpeg){style="width:180px; height:250px; object-fit:cover; margin:0;"}
+![](images/people/Yoke_Seng_Lee.jpg){style="width:180px; height:250px; object-fit:cover; margin:0;"}
 
 **Yoke Seng Lee, PhD**  
 *Postdoctoral Fellow*  
 New targeted therapies for acute myeloid leukemia (AML).  
-<i class="fa-regular fa-envelope"></i> [Email](mailto:ylee62@bwh.harvard.edu)  
+<i class="fa-regular fa-envelope"></i> [Email](mailto:ylee62@bwh.harvard.edu)
 :::
 
 ::: {.g-col-12 .g-col-md-4}
-![](images/people/Ksenia_Safina.jpeg){style="width:180px; height:250px; object-fit:cover; margin:0;"}
+![](images/people/Ksenia_Safina.jpg){style="width:180px; height:250px; object-fit:cover; margin:0;"}
 
 **Ksenia Safina, PhD**  
 *Postdoctoral Fellow*  
 Hematopoietic stem cell (HSC) aging and expansion, bioinformatics.  
-<i class="fa-regular fa-envelope"></i> [Email](mailto:ksafina@bwh.harvard.edu) 
+<i class="fa-regular fa-envelope"></i> [Email](mailto:ksafina@bwh.harvard.edu)
 &nbsp;<i class="fab fa-github"></i> [GitHub](https://github.com/noranekonobokkusu)
 :::
 
@@ -78,12 +78,22 @@ Immunotherapeutic targeting of leukemia cells.
 :::
 
 ::: {.g-col-12 .g-col-md-4}
+![](images/people/Shreya_Das.jpg){style="width:180px; height:250px; object-fit:cover; margin:0;"}
+
+**Shreya Das**  
+*Data Analyst*  
+Tracking residual AML cells after therapy.  
+<i class="fa-regular fa-envelope"></i> [Email](mailto:sdas23@bwh.harvard.edu)
+&nbsp;<i class="fab fa-github"></i> [GitHub](https://github.com/shreyadas-maple)
+:::
+
+::: {.g-col-12 .g-col-md-4}
 ![](images/people/Hailey_Tolson.jpg){style="width:180px; height:250px; object-fit:cover; margin:0;"}
 
 **Hailey Tolson**  
 *Research Technician*  
 Protein translation initiation factors and lab management.  
-<i class="fa-regular fa-envelope"></i> [Email](mailto:htolson@mgb.org)  
+<i class="fa-regular fa-envelope"></i> [Email](mailto:htolson@mgb.org)
 :::
 
 ::: {.g-col-12 .g-col-md-4}
@@ -102,6 +112,27 @@ HSC aging and lab management.
 *Exchange Student*  
 How HSC interactions change with age.  
 <i class="fa-regular fa-envelope"></i> [Email](mailto:hfriess@bwh.harvard.edu)  
+:::
+
+::: {.g-col-12 .g-col-md-4}
+![](images/people/Maritella_Petsa.jpg){style="width:180px; height:250px; object-fit:cover; margin:0;"}
+
+**Maritella Petsa**  
+*Undergraduate Student*  
+Cell type selectivity of eIF4A inhibition.  
+<i class="fa-regular fa-envelope"></i> [Email](mailto:maritellapetsa@college.harvard.edu)
+&nbsp;<i class="fab fa-github"></i> [GitHub](https://github.com/maritellapetsa)
+:::
+
+::: {.g-col-12 .g-col-md-4}
+![](images/people/Lesther_Ouma.png){style="width:180px; height:250px; object-fit:cover; margin:0;"}
+
+**Lesther Ouma**  
+*Undergraduate Student*  
+Transcript selectivity of eIF4A inhibition.  
+<i class="fa-regular fa-envelope"></i> [Email](mailto:louma@mgh.harvard.edu)
+&nbsp;<i class="fab fa-github"></i> [GitHub](https://github.com/Takeya1)
+&nbsp;<i class="fa-solid fa-globe"></i> [Website](https://lestherouma.com/)
 :::
 :::
 

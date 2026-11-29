@@ -31,7 +31,7 @@ Technologies are often the rate-limiting step in understanding complex biologica
 *Image from Weng et al., Nature 2024.*
 :::
 ::: {.g-col-12 .g-col-md-6 .text-center}
-![](images/home/240212_ReDeeM.jpeg){.img-fluid style="max-width: 400px;"}
+![](images/home/240212_ReDeeM.jpg){.img-fluid style="max-width: 400px;"}
 :::
 :::
 
